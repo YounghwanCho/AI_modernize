@@ -1,0 +1,60 @@
+{
+ "name": "page_images",
+ "feature": "F-COMMON-003",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/",
+   "output": {
+    "count": 14,
+    "media_count": 14,
+    "srcs": [
+     "/media/images/Breads_1.2e16d0ba.fill-200x200-c100.jpg",
+     "/media/images/Anadama_bread_1.2e16d0ba.fill-180x140-c100.jpg",
+     "/media/images/Bean-jam-bunanpankatori-cityj.2e16d0ba.fill-180x140-c100.jpg",
+     "/media/images/Appam_served_with_Coconut_Mil.2e16d0ba.fill-180x140-c100.jpg",
+     "/media/images/Arepa_asada.2e16d0ba.fill-180x140-c100.jpg",
+     "/media/images/hof-cornell-university-filter.df5c97ba.fill-430x210-c100.jpg",
+     "/media/images/reykjavik-sverrir-thorolfsson.2e16d0ba.fill-430x210-c100.jpg",
+     "/media/images/vik.2e16d0ba.fill-430x210-c100.jpg",
+     "/media/images/yeast.2e16d0ba.fill-430x254-c100.jpg",
+     "/media/images/Bedouins_making_bread.2e16d0ba.fill-430x254-c100.jpg",
+     "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-430x254-c100.jpg",
+     "/media/images/bakingsoda.2e16d0ba.fill-430x254-c100.jpg",
+     "/media/images/sliced.2e16d0ba.fill-430x254-c100.jpg",
+     "/media/images/bostoncream.2e16d0ba.fill-430x254-c100.jpg"
+    ]
+   }
+  },
+  {
+   "input": "/about/",
+   "output": {
+    "count": 1,
+    "media_count": 1,
+    "srcs": [
+     "/media/images/sprint_crew.width-500_7Vc30Yk.jpg"
+    ]
+   }
+  },
+  {
+   "input": "/gallery/",
+   "output": {
+    "count": 11,
+    "media_count": 11,
+    "srcs": [
+     "/media/images/breads1.2e16d0ba.fill-285x200-c100_ysRqVlp.jpg",
+     "/media/images/breads2.2e16d0ba.fill-285x200-c100_aWsov72.jpg",
+     "/media/images/breads3.2e16d0ba.fill-285x200-c100_dJZjX1r.jpg",
+     "/media/images/breads4.2e16d0ba.fill-285x200-c100_PxL0Sey.jpg",
+     "/media/images/bread5.2e16d0ba.fill-285x200-c100_3R3YNC9.jpg",
+     "/media/images/bread6.2e16d0ba.fill-285x200-c100_WaRRzzv.jpg",
+     "/media/images/yeast.2e16d0ba.fill-285x200-c100_OQDUctx.jpg",
+     "/media/images/Bedouins_making_bread.2e16d0ba.fill-285x200-c100_4BGVWxH.jpg",
+     "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-285x200-c100_6S97nb5.jpg",
+     "/media/images/soda_bread.2e16d0ba.fill-285x200-c100_qb9zyp8.jpg",
+     "/media/images/sliced.2e16d0ba.fill-285x200-c100_upCsfHK.jpg"
+    ]
+   }
+  }
+ ]
+}

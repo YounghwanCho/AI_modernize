@@ -1,0 +1,29 @@
+{
+ "name": "search_empty",
+ "feature": "F-SEARCH-002",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/search/",
+   "output": {
+    "status": 200,
+    "lines": [
+     "Search results",
+     "You didn’t search for anything!"
+    ],
+    "results": []
+   }
+  },
+  {
+   "input": "/search/?q=zzzznothing",
+   "output": {
+    "status": 200,
+    "lines": [
+     "Search results",
+     "No results found"
+    ],
+    "results": []
+   }
+  }
+ ]
+}

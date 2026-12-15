@@ -1,0 +1,43 @@
+{
+ "name": "search_header_form",
+ "feature": "F-SEARCH-003",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/",
+   "output": [
+    {
+     "action": "/search",
+     "method": "get",
+     "fields": [
+      {
+       "name": "q",
+       "type": "text",
+       "label": "Search the site",
+       "required": false,
+       "choices": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "input": "/blog/",
+   "output": [
+    {
+     "action": "/search",
+     "method": "get",
+     "fields": [
+      {
+       "name": "q",
+       "type": "text",
+       "label": "Search the site",
+       "required": false,
+       "choices": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

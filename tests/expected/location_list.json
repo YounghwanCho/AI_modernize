@@ -1,0 +1,46 @@
+{
+ "name": "location_list",
+ "feature": "F-LOCATION-003",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/locations/",
+   "output": {
+    "links": [
+     [
+      "/locations/akranes/",
+      "Akranes"
+     ],
+     [
+      "/locations/new-york/",
+      "Hof"
+     ],
+     [
+      "/locations/hofn/",
+      "Höfn"
+     ],
+     [
+      "/locations/reykjavik/",
+      "Reykjavik"
+     ],
+     [
+      "/locations/wellington/",
+      "Selfoss"
+     ],
+     [
+      "/locations/london/",
+      "Vik"
+     ]
+    ],
+    "addresses": [
+     "Skagabraut 43, 300 Akranes, Iceland",
+     "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+     "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+     "Laugavegur 36, 101 Reykjavík, Iceland",
+     "Eyravegur, 800 Selfoss, Iceland",
+     "Klettsvegi 1, 870 Vík, Iceland"
+    ]
+   }
+  }
+ ]
+}

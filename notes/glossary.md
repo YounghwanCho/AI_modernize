@@ -33,7 +33,7 @@
 
 | 항목 | 기준 | 근거 |
 |---|---|---|
-| 테스트 데이터 | 실제 `bakerydemodb`를 임시 파일로 **복사**하고 그 복사본에 `migrate`를 돌린 뒤 테스트한다. 원본 판에서는 할 일이 없고, 목표 판에서는 같은 복사본이 8.1 형식으로 바뀌어 이관 결과까지 함께 확인된다. 실제 DB는 읽기만 한다 | `notes/problems.md` PR-06 (a) · `notes/decisions.md` |
+| 테스트 데이터 | 고정 백업 `..\bakerydemodb.before`(SHA256 `f44facd6…e013`, 2026-12-15)를 임시 파일로 **복사**하고 그 복사본에 `migrate`를 돌린 뒤 테스트한다. 원본 판에서는 할 일이 없고, 목표 판에서는 같은 복사본이 8.1 형식으로 바뀌어 이관 결과까지 함께 확인된다. 백업과 실제 DB는 읽기만 한다. 다른 파일을 쓰려면 환경 변수 `BAKERY_TEST_SOURCE_DB` | `notes/problems.md` PR-06 (a) · `notes/decisions.md`(S5 ①-가) |
 | 격리 | 테스트마다 Django `TestCase` 트랜잭션 안에서 돌고 끝나면 되돌린다(검색 기록 · 문의 저장이 남지 않음) | D-TEST `TestCase` |
 | 러너 | `tests/support/runner.py`의 `DbCopyRunner`. 실행은 **명령 옵션** `--testrunner tests.support.runner.DbCopyRunner`으로만 한다(settings는 고치지 않음) | 사용자 결정 2026-12-15 · AGENTS.md §4.2 |
 | 실행 위치 | 저장소 맨 위에서 실행한다 — 템플릿 경로가 상대 경로다 | `notes/gap.md` G-17 |

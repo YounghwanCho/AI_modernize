@@ -1,0 +1,100 @@
+{
+ "name": "search_results",
+ "feature": "F-SEARCH-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/search/?q=bread",
+   "output": {
+    "status": 200,
+    "lines": [
+     "Search results",
+     "You searched for “bread”",
+     "Bread Bagel",
+     "Bread Black bread",
+     "Blog post: Bread and Circuses",
+     "Blog post: The Great Icelandic Baking Show",
+     "Blog post: The Joy of (Baking) Soda",
+     "Blog post: The Greatest Thing Since Sliced Bread"
+    ],
+    "results": [
+     [
+      "/breads/bagel/",
+      "Bagel"
+     ],
+     [
+      "/breads/black-bread/",
+      "Black bread"
+     ],
+     [
+      "/blog/bread-circuses/",
+      "Bread and Circuses"
+     ],
+     [
+      "/blog/icelandic-baking/",
+      "The Great Icelandic Baking Show"
+     ],
+     [
+      "/blog/joy-baking-soda/",
+      "The Joy of (Baking) Soda"
+     ],
+     [
+      "/blog/sliced-bread/",
+      "The Greatest Thing Since Sliced Bread"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "/search/?q=sourdough",
+   "output": {
+    "status": 200,
+    "lines": [
+     "Search results",
+     "You searched for “sourdough”",
+     "Blog post: The Greatest Thing Since Sliced Bread"
+    ],
+    "results": [
+     [
+      "/blog/sliced-bread/",
+      "The Greatest Thing Since Sliced Bread"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "/search/?q=Hofn",
+   "output": {
+    "status": 200,
+    "lines": [
+     "Search results",
+     "You searched for “Hofn”",
+     "Location: Höfn"
+    ],
+    "results": [
+     [
+      "/locations/hofn/",
+      "Höfn"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "/search/?q=yeast",
+   "output": {
+    "status": 200,
+    "lines": [
+     "Search results",
+     "You searched for “yeast”",
+     "Blog post: Tracking Wild Yeast"
+    ],
+    "results": [
+     [
+      "/blog/wild-yeast/",
+      "Tracking Wild Yeast"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "name": "contact_submit",
+ "feature": "F-CONTACT-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": {
+    "url": "/contact-us/",
+    "fields": {
+     "subject": "Test Subject",
+     "your_name": "Test Your Name",
+     "your_email": "tester@example.com",
+     "purpose": "Comment",
+     "body": "Test Body"
+    }
+   },
+   "output": {
+    "status": 200,
+    "lines": [
+     "Contact Us",
+     "Thanks!",
+     "We've received your message and will get back to you shortly."
+    ],
+    "saved": 1,
+    "mails": [
+     {
+      "to": [
+       "us@example.com"
+      ],
+      "subject": "Contact message from Wagtail Demo site",
+      "body": [
+       "Subject: Test Subject",
+       "Your Name: Test Your Name",
+       "Your Email: tester@example.com",
+       "Purpose: Comment",
+       "Body: Test Body"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

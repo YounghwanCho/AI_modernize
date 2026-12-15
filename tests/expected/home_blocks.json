@@ -1,0 +1,150 @@
+{
+ "name": "home_blocks",
+ "feature": "F-NAV-003",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/",
+   "output": {
+    "headings": [
+     "Welcome to the Wagtail Bakery!",
+     "Our most excellent bread",
+     "Breads",
+     "Anadama",
+     "Anpan",
+     "Appam",
+     "Arepa",
+     "Locations",
+     "Hof",
+     "Reykjavik",
+     "Vik",
+     "Blog",
+     "Tracking Wild Yeast",
+     "Bread and Circuses",
+     "The Great Icelandic Baking Show",
+     "The Joy of (Baking) Soda",
+     "The Greatest Thing Since Sliced Bread",
+     "Desserts with Benefits"
+    ],
+    "links": [
+     [
+      "/about/",
+      "Learn more about Wagtail"
+     ],
+     [
+      "/breads/anadama-bread/",
+      ""
+     ],
+     [
+      "/breads/anadama-bread/",
+      "Anadama"
+     ],
+     [
+      "/breads/anpan/",
+      ""
+     ],
+     [
+      "/breads/anpan/",
+      "Anpan"
+     ],
+     [
+      "/breads/appam-hoppers/",
+      ""
+     ],
+     [
+      "/breads/appam-hoppers/",
+      "Appam"
+     ],
+     [
+      "/breads/arepa/",
+      ""
+     ],
+     [
+      "/breads/arepa/",
+      "Arepa"
+     ],
+     [
+      "https://en.wikipedia.org/wiki/Staple_food",
+      "staple food"
+     ],
+     [
+      "https://en.wikipedia.org/wiki/Dough",
+      "dough"
+     ],
+     [
+      "https://en.wikipedia.org/wiki/Flour",
+      "flour"
+     ],
+     [
+      "https://en.wikipedia.org/wiki/Water",
+      "water"
+     ],
+     [
+      "https://en.wikipedia.org/wiki/Baking",
+      "baking"
+     ],
+     [
+      "https://en.wikipedia.org/wiki/Agriculture#History",
+      "agriculture"
+     ],
+     [
+      "https://en.wikipedia.org/wiki/Leaven",
+      "leavened"
+     ],
+     [
+      "https://en.wikipedia.org/wiki/Sourdough",
+      "sourdough"
+     ],
+     [
+      "/locations/new-york/",
+      ""
+     ],
+     [
+      "/locations/new-york/",
+      "Hof"
+     ],
+     [
+      "/locations/reykjavik/",
+      ""
+     ],
+     [
+      "/locations/reykjavik/",
+      "Reykjavik"
+     ],
+     [
+      "/locations/london/",
+      ""
+     ],
+     [
+      "/locations/london/",
+      "Vik"
+     ],
+     [
+      "/blog/wild-yeast/",
+      "Tracking Wild Yeast"
+     ],
+     [
+      "/blog/bread-circuses/",
+      "Bread and Circuses"
+     ],
+     [
+      "/blog/icelandic-baking/",
+      "The Great Icelandic Baking Show"
+     ],
+     [
+      "/blog/joy-baking-soda/",
+      "The Joy of (Baking) Soda"
+     ],
+     [
+      "/blog/sliced-bread/",
+      "The Greatest Thing Since Sliced Bread"
+     ],
+     [
+      "/blog/desserts-benefits/",
+      "Desserts with Benefits"
+     ]
+    ]
+   }
+  }
+ ]
+}

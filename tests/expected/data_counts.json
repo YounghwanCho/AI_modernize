@@ -1,0 +1,29 @@
+{
+ "name": "data_counts",
+ "feature": "F-DATA-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "db",
+   "output": {
+    "pages": 31,
+    "live_pages": 31,
+    "pages_by_type": {
+     "base.formpage": 1,
+     "base.gallerypage": 1,
+     "base.homepage": 1,
+     "base.standardpage": 1,
+     "blog.blogindexpage": 1,
+     "blog.blogpage": 6,
+     "breads.breadpage": 11,
+     "breads.breadsindexpage": 1,
+     "locations.locationpage": 6,
+     "locations.locationsindexpage": 1,
+     "wagtailcore.page": 1
+    },
+    "images": 37,
+    "documents": 0
+   }
+  }
+ ]
+}

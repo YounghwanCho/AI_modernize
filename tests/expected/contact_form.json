@@ -1,0 +1,57 @@
+{
+ "name": "contact_form",
+ "feature": "F-CONTACT-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/contact-us/",
+   "output": [
+    {
+     "action": "/contact-us/",
+     "method": "post",
+     "fields": [
+      {
+       "name": "subject",
+       "type": "text",
+       "label": "Subject",
+       "required": true,
+       "choices": []
+      },
+      {
+       "name": "your_name",
+       "type": "text",
+       "label": "Your Name",
+       "required": true,
+       "choices": []
+      },
+      {
+       "name": "your_email",
+       "type": "email",
+       "label": "Your Email",
+       "required": true,
+       "choices": []
+      },
+      {
+       "name": "purpose",
+       "type": "select",
+       "label": "Purpose",
+       "required": false,
+       "choices": [
+        "Comment",
+        "Question",
+        "Feedback"
+       ]
+      },
+      {
+       "name": "body",
+       "type": "textarea",
+       "label": "Body",
+       "required": true,
+       "choices": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

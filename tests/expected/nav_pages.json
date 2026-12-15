@@ -1,0 +1,76 @@
+{
+ "name": "nav_pages",
+ "feature": "F-NAV-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Welcome to the Wagtail Bakery!"
+    ]
+   }
+  },
+  {
+   "input": "/breads/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Breads"
+    ]
+   }
+  },
+  {
+   "input": "/locations/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Locations",
+     "Akranes",
+     "Hof",
+     "Höfn",
+     "Reykjavik",
+     "Selfoss",
+     "Vik"
+    ]
+   }
+  },
+  {
+   "input": "/blog/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Blog"
+    ]
+   }
+  },
+  {
+   "input": "/gallery/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Gallery"
+    ]
+   }
+  },
+  {
+   "input": "/contact-us/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Contact Us"
+    ]
+   }
+  },
+  {
+   "input": "/about/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "About"
+    ]
+   }
+  }
+ ]
+}

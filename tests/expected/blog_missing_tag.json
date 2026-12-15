@@ -1,0 +1,35 @@
+{
+ "name": "blog_missing_tag",
+ "feature": "F-BLOG-003",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/blog/tags/no-such-tag/",
+   "output": {
+    "status": 302,
+    "location": "/blog/",
+    "alerts": [
+     "There are no blog posts tagged with \"no-such-tag\""
+    ]
+   }
+  },
+  {
+   "input": "/blog/tags/",
+   "output": {
+    "status": 302,
+    "location": "/blog/",
+    "alerts": []
+   }
+  },
+  {
+   "input": "/blog/tags/Yeast/",
+   "output": {
+    "status": 302,
+    "location": "/blog/",
+    "alerts": [
+     "There are no blog posts tagged with \"Yeast\""
+    ]
+   }
+  }
+ ]
+}

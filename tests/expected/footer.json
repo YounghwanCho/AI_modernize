@@ -1,0 +1,49 @@
+{
+ "name": "footer",
+ "feature": "F-COMMON-004",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/",
+   "output": {
+    "lines": [
+     "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "links": [
+     "https://github.com/wagtail/wagtail",
+     "https://twitter.com/wagtailcms",
+     "https://wagtail.org/"
+    ]
+   }
+  },
+  {
+   "input": "/blog/",
+   "output": {
+    "lines": [
+     "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "links": [
+     "https://github.com/wagtail/wagtail",
+     "https://twitter.com/wagtailcms",
+     "https://wagtail.org/"
+    ]
+   }
+  },
+  {
+   "input": "/contact-us/",
+   "output": {
+    "lines": [
+     "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "links": [
+     "https://github.com/wagtail/wagtail",
+     "https://twitter.com/wagtailcms",
+     "https://wagtail.org/"
+    ]
+   }
+  }
+ ]
+}

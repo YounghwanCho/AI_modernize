@@ -1,0 +1,100 @@
+{
+ "name": "bread_list",
+ "feature": "F-BREAD-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/breads/",
+   "output": [
+    [
+     "/breads/bolani/",
+     [
+      "Bolani",
+      "Origin Afghanistan",
+      "Type Flatbread"
+     ]
+    ],
+    [
+     "/breads/black-bread/",
+     [
+      "Black bread",
+      "Origin Scandinavia",
+      "Type Rye bread"
+     ]
+    ],
+    [
+     "/breads/bhakri/",
+     [
+      "Bhakri",
+      "Origin India Pakistan",
+      "Type Unleavened Flatbread"
+     ]
+    ],
+    [
+     "/breads/bazin/",
+     [
+      "Bazin",
+      "Origin Libya",
+      "Type Unleavened bread"
+     ]
+    ],
+    [
+     "/breads/bammy/",
+     [
+      "Bammy",
+      "Origin Jamaica",
+      "Type Flatbread"
+     ]
+    ],
+    [
+     "/breads/baguette-french-stick-french-bread/",
+     [
+      "Baguette",
+      "Origin France",
+      "Type Yeast bread"
+     ]
+    ],
+    [
+     "/breads/bagel/",
+     [
+      "Bagel",
+      "Origin Polish/Ashkenazi Jewish",
+      "Type Yeast bread"
+     ]
+    ],
+    [
+     "/breads/arepa/",
+     [
+      "Arepa",
+      "Origin South America (Northern)",
+      "Type Cornbread"
+     ]
+    ],
+    [
+     "/breads/appam-hoppers/",
+     [
+      "Appam",
+      "Origin India (Kerala) Sri Lanka",
+      "Type Varies widely"
+     ]
+    ],
+    [
+     "/breads/anpan/",
+     [
+      "Anpan",
+      "Origin Japan",
+      "Type Sweet bun"
+     ]
+    ],
+    [
+     "/breads/anadama-bread/",
+     [
+      "Anadama",
+      "Origin United States (New England)",
+      "Type Yeast bread"
+     ]
+    ]
+   ]
+  }
+ ]
+}

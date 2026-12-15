@@ -1,0 +1,63 @@
+{
+ "name": "blog_tag_links",
+ "feature": "F-BLOG-002",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/blog/tags/baking",
+   "output": {
+    "status": 301,
+    "location": "/blog/tags/baking/"
+   }
+  },
+  {
+   "input": "/blog/tags/dessert",
+   "output": {
+    "status": 301,
+    "location": "/blog/tags/dessert/"
+   }
+  },
+  {
+   "input": "/blog/tags/fermentation",
+   "output": {
+    "status": 301,
+    "location": "/blog/tags/fermentation/"
+   }
+  },
+  {
+   "input": "/blog/tags/fire",
+   "output": {
+    "status": 301,
+    "location": "/blog/tags/fire/"
+   }
+  },
+  {
+   "input": "/blog/tags/grain",
+   "output": {
+    "status": 301,
+    "location": "/blog/tags/grain/"
+   }
+  },
+  {
+   "input": "/blog/tags/sandwich",
+   "output": {
+    "status": 301,
+    "location": "/blog/tags/sandwich/"
+   }
+  },
+  {
+   "input": "/blog/tags/soda",
+   "output": {
+    "status": 301,
+    "location": "/blog/tags/soda/"
+   }
+  },
+  {
+   "input": "/blog/tags/yeast",
+   "output": {
+    "status": 301,
+    "location": "/blog/tags/yeast/"
+   }
+  }
+ ]
+}

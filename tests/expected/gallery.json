@@ -1,0 +1,45 @@
+{
+ "name": "gallery",
+ "feature": "F-GALLERY-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/gallery/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Gallery"
+    ],
+    "lines": [
+     "Gallery",
+     "Some of our best-baked images, from around the world.",
+     "Breads 1",
+     "Breads 2",
+     "Breads 3",
+     "Breads 4",
+     "Breads 5",
+     "Breads 6",
+     "Yeast",
+     "Bedouins",
+     "Ølandshvedebrød",
+     "Soda Bread",
+     "Sandwich Bread"
+    ],
+    "captions": [
+     "Breads 1",
+     "Breads 2",
+     "Breads 3",
+     "Breads 4",
+     "Breads 5",
+     "Breads 6",
+     "Yeast",
+     "Bedouins",
+     "Ølandshvedebrød",
+     "Soda Bread",
+     "Sandwich Bread"
+    ],
+    "images": 11
+   }
+  }
+ ]
+}

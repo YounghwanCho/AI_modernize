@@ -1,0 +1,18 @@
+{
+ "name": "blog_order",
+ "feature": "F-BLOG-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/blog/",
+   "output": [
+    "The Great Icelandic Baking Show",
+    "Desserts with Benefits",
+    "Bread and Circuses",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Tracking Wild Yeast"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "name": "location_hours",
+ "feature": "F-LOCATION-001",
+ "source": "legacy-start + .venv (Wagtail 2.16.3 · Django 4.0.10) — tests/support/capture.py",
+ "rows": [
+  {
+   "input": "/locations/akranes/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Akranes"
+    ],
+    "hours": [
+     "MON: 9 a.m. - 6 p.m.",
+     "TUES: 9 a.m. - 8 p.m.",
+     "WED: 6 a.m. - 6 p.m.",
+     "THUR: 9 a.m. - 10 p.m.",
+     "FRI: 9 a.m. - 6 p.m.",
+     "SAT: 9 a.m. - 1 p.m.",
+     "SUN: Closed"
+    ]
+   }
+  },
+  {
+   "input": "/locations/new-york/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Hof"
+    ],
+    "hours": [
+     "MON: 8 a.m. - 6 p.m.",
+     "TUES: 8 a.m. - 8 p.m.",
+     "WED: 8 a.m. - 8 p.m.",
+     "THUR: 8 a.m. - 5 p.m.",
+     "FRI: 8 a.m. - 5 p.m.",
+     "SAT: Closed",
+     "SUN: Closed"
+    ]
+   }
+  },
+  {
+   "input": "/locations/hofn/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Höfn"
+    ],
+    "hours": [
+     "MON: 9 a.m. - 6 p.m.",
+     "TUES: 9 a.m. - 8 p.m.",
+     "WED: 6 a.m. - 6 p.m.",
+     "THUR: 9 a.m. - 10 p.m.",
+     "FRI: 9 a.m. - 6 p.m.",
+     "SAT: 9 a.m. - 1 p.m.",
+     "SUN: Closed"
+    ]
+   }
+  },
+  {
+   "input": "/locations/reykjavik/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Reykjavik"
+    ],
+    "hours": [
+     "MON: 9 a.m. - 6 p.m.",
+     "TUES: 9 a.m. - 8 p.m.",
+     "WED: 6 a.m. - 6 p.m.",
+     "THUR: 9 a.m. - 10 p.m.",
+     "FRI: 9 a.m. - 6 p.m.",
+     "SAT: 9 a.m. - 1 p.m.",
+     "SUN: Closed"
+    ]
+   }
+  },
+  {
+   "input": "/locations/wellington/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Selfoss"
+    ],
+    "hours": [
+     "MON: 8 a.m. - 6 p.m.",
+     "TUES: Closed",
+     "WED: 9 a.m. - 6 p.m.",
+     "THUR: 9 a.m. - 6 p.m.",
+     "FRI: 9 a.m. - 6 p.m.",
+     "SAT: 7 a.m. - 1 p.m.",
+     "SUN: Closed"
+    ]
+   }
+  },
+  {
+   "input": "/locations/london/",
+   "output": {
+    "status": 200,
+    "h1": [
+     "Vik"
+    ],
+    "hours": [
+     "MON: 6 a.m. - 8 p.m.",
+     "TUES: 5 a.m. - 9 p.m.",
+     "WED: 8 a.m. - 6 p.m.",
+     "THUR: 7 a.m. - 7 p.m.",
+     "FRI: Closed",
+     "SAT: 7 a.m. - 7 p.m.",
+     "SUN: 9 a.m. - noon"
+    ]
+   }
+  }
+ ]
+}
