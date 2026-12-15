@@ -39,4 +39,11 @@
 | 실행 위치 | 저장소 맨 위에서 실행한다 — 템플릿 경로가 상대 경로다 | `notes/gap.md` G-17 |
 | 도구 | `TestCase` · `Client` · `subTest` · `unittest.mock.patch`(시각 고정)만. 새 패키지 설치 없음 | AGENTS.md §2.4-5 · §5 S3 |
 | 기대값 기준 시점 | S5에서 기대값을 뽑는 시점의 `bakerydemodb` 상태. 그 뒤 서버에서 문의 · 검색을 하면 DB가 바뀌어 기대값과 어긋날 수 있다 — 기준점 전에 `..\bakerydemodb.before` 백업을 권한다(승인 필요) | AGENTS.md §0 DB 줄 |
-| ☰ 메뉴(F-NAV-002) | Django 테스트로 고정하지 않는다. 단계 끝마다 Playwright MCP로 확인하고 결과를 기록한다(창 폭 767px에서 단추가 보이고, 누르면 6개 링크가 펼쳐졌다 접히며, 콘솔 에러 0) | 사용자 결정 2026-12-15 · AGENTS.md §5 S5 |
+| ☰ 메뉴(F-NAV-002) | Django 테스트로 고정하지 않는다(§4 목록). 단계 끝마다 Playwright MCP로 확인하고 결과를 기록한다(창 폭 767px에서 단추가 보이고, 누르면 6개 링크가 펼쳐졌다 접히며, 콘솔 에러 0) | 사용자 결정 2026-12-15 · AGENTS.md §5 S5 |
+
+## 4. 테스트로 고정하지 않는 기능
+`harness/check_ids.py`는 이 표의 기능 ID만 「테스트 없는 기능」에서 뺀다. 매핑(`notes/FEATURE_MAP.md`)에는 그대로 적는다. 줄을 더하려면 사용자 결정이 필요하다.
+
+| 기능 ID | 대신 확인하는 방법 | 결정 |
+|---|---|---|
+| `F-NAV-002` | Playwright MCP — 단계 끝마다 확인하고 결과를 기록한다(§3) | `notes/decisions.md` 2026-12-15 |

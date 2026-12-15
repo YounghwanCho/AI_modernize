@@ -1,0 +1,75 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git push *--force*)",
+      "Bash(git push * -f*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean *)",
+      "Bash(git tag -d *)",
+      "Bash(git tag --delete *)",
+      "PowerShell(git push *--force*)",
+      "PowerShell(git push * -f*)",
+      "PowerShell(git reset --hard*)",
+      "PowerShell(git clean *)",
+      "PowerShell(git tag -d *)",
+      "PowerShell(git tag --delete *)",
+      "Edit(/.venv/**)",
+      "Edit(/bakerydemodb)",
+      "Edit(//c/dev/AI_modernize/lab/modernize/setup/**)",
+      "Edit(//c/dev/AI_modernize/lab/modernize/.tools/**)",
+      "Read(/.env)",
+      "Read(/bakerydemo/settings/local.py)"
+    ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git tag *)",
+      "Bash(git push *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git tag *)",
+      "PowerShell(git push *)",
+      "Bash(pip install *)",
+      "Bash(* -m pip install *)",
+      "Bash(* -m venv *)",
+      "Bash(*manage.py migrate*)",
+      "Bash(cp *bakerydemodb*)",
+      "PowerShell(* -m pip install *)",
+      "PowerShell(* -m venv *)",
+      "PowerShell(*manage.py migrate*)",
+      "PowerShell(Copy-Item *bakerydemodb*)"
+    ],
+    "allow": [
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(.venv/Scripts/python.exe manage.py test *)",
+      "Bash(.venv/Scripts/python.exe -Wa manage.py test *)",
+      "Bash(.venv/Scripts/python.exe manage.py check*)",
+      "Bash(.venv/Scripts/python.exe manage.py makemigrations --check --dry-run*)",
+      "Bash(.venv/Scripts/python.exe harness/check_ids.py*)",
+      "PowerShell(git status*)",
+      "PowerShell(git diff*)",
+      "PowerShell(git log*)",
+      "PowerShell(git show*)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py test *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe -Wa manage.py test *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py check*)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py makemigrations --check --dry-run*)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe harness\\check_ids.py*)",
+      "mcp__playwright__*"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR/.venv/Scripts/python.exe\" \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
