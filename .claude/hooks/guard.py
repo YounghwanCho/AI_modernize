@@ -22,6 +22,9 @@ def block(msg):
 
 
 def main():
+    # Windows 콘솔 기본 코드 페이지(cp949)로 내보내면 Claude Code 화면에서 한글이 깨진다
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8")
     try:
         data = json.load(sys.stdin)
     except (ValueError, OSError):

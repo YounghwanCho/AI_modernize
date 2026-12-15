@@ -1,0 +1,32 @@
+# ID 등록부
+
+> 갱신: 2026-12-15 · 근거 커밋 c067834(태그 `baseline-tests`)
+> 발급한 ID와 폐기한 ID. 규칙은 AGENTS.md §3.3 — 저장소 안에서 고유하고, 지운 ID는 「폐기」 절에 남기며 다시 쓰지 않는다. 이 파일은 메인 대화만 고친다.
+
+## 발급 — 기능 ID (26)
+
+| 기능 ID | 발급 | 출처 |
+|---|---|---|
+| F-NAV-001 · F-NAV-002 · F-NAV-003 | 2026-12-15 | `notes/keep.md` |
+| F-BLOG-001 · F-BLOG-002 · F-BLOG-003 · F-BLOG-004 · F-BLOG-005 | 2026-12-15 | `notes/keep.md` |
+| F-BREAD-001 | 2026-12-15 | `notes/keep.md` |
+| F-LOCATION-001 · F-LOCATION-002 · F-LOCATION-003 | 2026-12-15 | `notes/keep.md` |
+| F-SEARCH-001 · F-SEARCH-002 · F-SEARCH-003 | 2026-12-15 | `notes/keep.md` |
+| F-CONTACT-001 · F-CONTACT-002 · F-CONTACT-003 | 2026-12-15 | `notes/keep.md` |
+| F-API-001 · F-API-002 | 2026-12-15 | `notes/keep.md` |
+| F-DATA-001 | 2026-12-15 | `notes/keep.md` |
+| F-GALLERY-001 | 2026-12-15 | `notes/keep.md` |
+| F-COMMON-001 · F-COMMON-002 · F-COMMON-003 · F-COMMON-004 | 2026-12-15 | `notes/keep.md`(F-COMMON-004는 S2에서 더함) |
+
+## 발급 — 테스트 ID (31)
+
+| TYPE | 테스트 ID | 발급 |
+|---|---|---|
+| FUNC (25) | T-NAV-001-FUNC-001 · T-NAV-003-FUNC-001 · T-BLOG-001-FUNC-001 · T-BLOG-002-FUNC-001 · T-BLOG-003-FUNC-001 · T-BLOG-004-FUNC-001 · T-BLOG-005-FUNC-001 · T-BREAD-001-FUNC-001 · T-LOCATION-001-FUNC-001 · T-LOCATION-002-FUNC-001 · T-LOCATION-003-FUNC-001 · T-SEARCH-001-FUNC-001 · T-SEARCH-002-FUNC-001 · T-SEARCH-003-FUNC-001 · T-CONTACT-001-FUNC-001 · T-CONTACT-002-FUNC-001 · T-CONTACT-003-FUNC-001 · T-API-001-FUNC-001 · T-API-002-FUNC-001 · T-DATA-001-FUNC-001 · T-GALLERY-001-FUNC-001 · T-COMMON-001-FUNC-001 · T-COMMON-002-FUNC-001 · T-COMMON-003-FUNC-001 · T-COMMON-004-FUNC-001 | 2026-12-15 (S5) |
+| INT (2) | T-SEARCH-001-INT-001 · T-CONTACT-001-INT-001 | 2026-12-15 (S5) |
+| REG (4) | T-BLOG-002-REG-001 · T-LOCATION-001-REG-001 · T-LOCATION-002-REG-001 · T-API-001-REG-001 | 2026-12-15 (S5) |
+| PERF (0) | — | — |
+
+## 폐기
+
+없음.
